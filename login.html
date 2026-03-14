@@ -1,0 +1,582 @@
+<html lang="zh">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>Any Router</title>
+    <script type="module" crossorigin="" src="/assets/index-Dultz3N6.js"></script>
+    <link rel="modulepreload" crossorigin="" href="/assets/react-core-DtMAePju.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/semi-ui-CXz2njRp.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/tools-CVFmSOOS.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/react-components-XvIrFW7f.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/i18n-CpfCv-ly.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/semantic-BBNwh2dL.js">
+    <link rel="stylesheet" crossorigin="" href="/assets/semi-ui-yRXI6evF.css">
+    <link rel="stylesheet" crossorigin="" href="/assets/index-Do9owgQL.css">
+</head>
+
+<body style="overflow: hidden; width: calc(100% + 0px);">
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root">
+        <section class="semi-layout" style="height: 100vh; display: flex; flex-direction: column; overflow: hidden;">
+            <header class="semi-layout-header"
+                style="padding: 0px; height: auto; line-height: normal; position: fixed; width: 100%; top: 0px; z-index: 100;">
+                <header
+                    class="text-semi-color-text-0 sticky top-0 z-50 transition-colors duration-300 bg-white/75 dark:bg-zinc-900/75 backdrop-blur-lg">
+                    <div class="w-full px-2">
+                        <div class="flex items-center justify-between h-16">
+                            <div class="flex items-center">
+                                <div class="md:hidden"><button aria-label="打开菜单"
+                                        class="semi-button semi-button-tertiary semi-button-borderless !p-2 !text-current focus:!bg-semi-color-fill-1 dark:focus:!bg-gray-700 semi-button-with-icon semi-button-with-icon-only"
+                                        type="button" aria-disabled="false"><span class="semi-button-content"><span
+                                                role="img" aria-label="menu"
+                                                class="semi-icon semi-icon-default semi-icon-menu text-lg"><svg
+                                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                                    width="1em" height="1em" focusable="false" aria-hidden="true">
+                                                    <g opacity="0.99">
+                                                        <path
+                                                            d="M2 19.5c0-.83.67-1.5 1.5-1.5h17a1.5 1.5 0 0 1 0 3h-17A1.5 1.5 0 0 1 2 19.5Z"
+                                                            fill="currentColor"></path>
+                                                        <path
+                                                            d="M2 12c0-.83.67-1.5 1.5-1.5h17a1.5 1.5 0 0 1 0 3h-17A1.5 1.5 0 0 1 2 12Z"
+                                                            fill="currentColor"></path>
+                                                        <path
+                                                            d="M2 4.5C2 3.67 2.67 3 3.5 3h17a1.5 1.5 0 0 1 0 3h-17A1.5 1.5 0 0 1 2 4.5Z"
+                                                            fill="currentColor"></path>
+                                                    </g>
+                                                </svg></span></span></button></div><a
+                                    class="flex items-center gap-2 group ml-2" href="/"><img src="/logo.png" alt="logo"
+                                        class="h-7 md:h-8 transition-transform duration-300 ease-in-out group-hover:scale-105 rounded-full">
+                                    <div class="hidden md:flex items-center gap-2">
+                                        <div class="flex items-center gap-2">
+                                            <h4
+                                                class="semi-typography !text-lg !font-semibold !mb-0 
+                                                          bg-gradient-to-r from-blue-500 to-purple-500 dark:from-blue-400 dark:to-purple-400
+                                                          bg-clip-text text-transparent semi-typography-primary semi-typography-normal semi-typography-h4">
+                                                Any Router</h4>
+                                        </div>
+                                    </div>
+                                </a>
+                                <nav class="hidden md:flex items-center gap-1 lg:gap-2 ml-6"><a
+                                        class="flex items-center gap-1 p-2 text-sm text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-md font-semibold"
+                                        href="/"><span>首页</span></a><a
+                                        class="flex items-center gap-1 p-2 text-sm text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-md font-semibold"
+                                        href="/login"><span>控制台</span></a><a
+                                        class="flex items-center gap-1 p-2 text-sm text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors rounded-md font-semibold"
+                                        href="/pricing"><span>定价</span></a></nav>
+                            </div>
+                            <div class="flex items-center gap-2 md:gap-3"><button aria-label="使用指南"
+                                    class="semi-button semi-button-tertiary semi-button-borderless !p-1.5 !text-current focus:!bg-semi-color-fill-1 dark:focus:!bg-gray-700 !rounded-full !bg-semi-color-fill-0 dark:!bg-semi-color-fill-1 hover:!bg-semi-color-fill-1 dark:hover:!bg-semi-color-fill-2 semi-button-with-icon"
+                                    type="button" aria-disabled="false"><span class="semi-button-content"><span
+                                            role="img" aria-label="bell"
+                                            class="semi-icon semi-icon-default semi-icon-bell text-lg"><svg
+                                                viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                                width="1em" height="1em" focusable="false" aria-hidden="true">
+                                                <path
+                                                    d="M18 9a6 6 0 0 0-3-5.2 3 3 0 0 0-6 0A6 6 0 0 0 6 9s0 2-.5 4c-.28 1.13-1.69 2.9-2.86 4.23-.58.67-.12 1.77.77 1.77H20.6c.89 0 1.35-1.1.77-1.77-1.17-1.32-2.58-3.1-2.86-4.23-.5-2-.5-4-.5-4Z"
+                                                    fill="currentColor"></path>
+                                                <path d="M15 20a3 3 0 1 1-6 0h6Z" fill="currentColor"></path>
+                                            </svg></span><span class="semi-button-content-right"
+                                            x-semi-prop="children">使用指南</span></span></button><button aria-label="切换主题"
+                                    class="semi-button semi-button-tertiary semi-button-borderless !p-1.5 !text-current focus:!bg-semi-color-fill-1 dark:focus:!bg-gray-700 !rounded-full !bg-semi-color-fill-0 dark:!bg-semi-color-fill-1 hover:!bg-semi-color-fill-1 dark:hover:!bg-semi-color-fill-2 semi-button-with-icon semi-button-with-icon-only"
+                                    type="button" aria-disabled="false"><span class="semi-button-content"><span
+                                            role="img" aria-label="moon"
+                                            class="semi-icon semi-icon-large semi-icon-moon text-gray-300"><svg
+                                                viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                                width="1em" height="1em" focusable="false" aria-hidden="true">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="M12 23a11 11 0 1 0 0-22 11 11 0 0 0 0 22Zm5-8c.48 0 .94-.05 1.39-.14a7 7 0 1 1-7.78-9.72A7 7 0 0 0 17 15Z"
+                                                    fill="currentColor"></path>
+                                            </svg></span></span></button><button aria-label="切换语言" aria-haspopup="true"
+                                    tabindex="0"
+                                    class="semi-button semi-button-tertiary semi-button-borderless !p-1.5 !text-current focus:!bg-semi-color-fill-1 dark:focus:!bg-gray-700 !rounded-full !bg-semi-color-fill-0 dark:!bg-semi-color-fill-1 hover:!bg-semi-color-fill-1 dark:hover:!bg-semi-color-fill-2 semi-button-with-icon semi-button-with-icon-only"
+                                    type="button" aria-disabled="false" aria-describedby="bbeng23"
+                                    data-popupid="bbeng23"><span class="semi-button-content"><span role="img"
+                                            aria-label="language"
+                                            class="semi-icon semi-icon-default semi-icon-language text-lg"><svg
+                                                viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                                width="1em" height="1em" focusable="false" aria-hidden="true">
+                                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                                    d="m6.62 3.25.44.75H2.6C1.72 4 1 4.67 1 5.5S1.72 7 2.6 7h1.9c0 2.45 1.1 4.71 2.5 6.5-1.1.64-2.63 1-4 1a1.5 1.5 0 1 0 0 3c2.23 0 4.3-.7 6-1.88 1.4.98 3.06 1.62 4.85 1.82l-1.7 3.39a1.5 1.5 0 0 0 2.7 1.34l.58-1.17h4.14l.59 1.17a1.5 1.5 0 0 0 2.68-1.34l-4-8a1.5 1.5 0 0 0-2.68 0l-.85 1.7a1.5 1.5 0 0 0-.31-.03c-1.37 0-2.9-.36-4-1A10.7 10.7 0 0 0 13.5 7h1.9c.88 0 1.6-.67 1.6-1.5S16.28 4 15.4 4h-4.88l-1.3-2.25a1.5 1.5 0 0 0-2.6 1.5ZM7.5 7h3c0 1.69-.56 3.25-1.5 4.5A7.47 7.47 0 0 1 7.5 7Zm10 9.85L18.57 19h-2.14l1.07-2.15Z"
+                                                    fill="currentColor"></path>
+                                            </svg></span></span></button>
+                                <div class="flex items-center"><a class="flex" href="/login"><button
+                                            class="semi-button semi-button-tertiary semi-button-borderless flex items-center justify-center !py-[10px] !px-1.5 !bg-semi-color-fill-0 dark:!bg-semi-color-fill-1 hover:!bg-semi-color-fill-1 dark:hover:!bg-gray-700 transition-colors !rounded-l-full !rounded-r-none"
+                                            type="button" aria-disabled="false"><span class="semi-button-content"
+                                                x-semi-prop="children"><span
+                                                    class="!text-xs !text-semi-color-text-1 dark:!text-gray-300 !p-1.5">登录</span></span></button></a>
+                                    <div class="hidden md:block"><a class="flex -ml-px" href="/register"><button
+                                                class="semi-button semi-button-primary flex items-center justify-center !py-[10px] !px-1.5 !rounded-r-full !rounded-l-none"
+                                                type="button" aria-disabled="false"><span class="semi-button-content"
+                                                    x-semi-prop="children"><span
+                                                        class="!text-xs !text-white !p-1.5">注册</span></span></button></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:hidden">
+                        <div class="
+            absolute top-16 left-0 right-0 bg-semi-color-bg-0 
+            shadow-lg p-3
+            transform transition-all duration-300 ease-in-out
+            -translate-y-4 opacity-0 invisible
+          ">
+                            <nav class="flex flex-col gap-1"><a
+                                    class="flex items-center gap-1 p-3 w-full text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-md transition-colors font-semibold"
+                                    href="/"><span>首页</span></a><a
+                                    class="flex items-center gap-1 p-3 w-full text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-md transition-colors font-semibold"
+                                    href="/login"><span>控制台</span></a><a
+                                    class="flex items-center gap-1 p-3 w-full text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-md transition-colors font-semibold"
+                                    href="/pricing"><span>定价</span></a></nav>
+                        </div>
+                    </div>
+                </header>
+            </header>
+            <section class="semi-layout"
+                style="margin-top: 64px; height: calc(-64px + 100vh); overflow: auto; display: flex; flex-direction: column;">
+                <section class="semi-layout"
+                    style="margin-left: 0px; transition: margin-left 0.3s; flex: 1 1 auto; display: flex; flex-direction: column;">
+                    <main class="semi-layout-content"
+                        style="flex: 1 0 auto; overflow-y: hidden; padding: 0px; position: relative;">
+                        <div class="bg-gray-100 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+                            <div class="w-full max-w-sm">
+                                <div class="flex flex-col items-center">
+                                    <div class="w-full max-w-md">
+                                        <div class="flex items-center justify-center mb-6 gap-2"><img src="/logo.png"
+                                                alt="Logo" class="h-10 rounded-full">
+                                            <h3
+                                                class="semi-typography !text-gray-800 semi-typography-primary semi-typography-normal semi-typography-h3">
+                                                Any Router</h3>
+                                        </div>
+                                        <div aria-busy="false"
+                                            class="semi-card shadow-xl border-0 !rounded-2xl overflow-hidden semi-card-bordered">
+                                            <div class="semi-card-body">
+                                                <div class="flex justify-center pt-6 pb-2">
+                                                    <h3
+                                                        class="semi-typography text-gray-800 dark:text-gray-200 semi-typography-primary semi-typography-normal semi-typography-h3">
+                                                        登 录</h3>
+                                                </div>
+                                                <div class="px-2 py-8">
+                                                    <div class="space-y-3"><button
+                                                            class="semi-button semi-button-tertiary semi-button-size-large semi-button-outline w-full h-12 flex items-center justify-center !rounded-full border border-gray-200 hover:bg-gray-50 transition-colors semi-button-with-icon"
+                                                            type="button" aria-disabled="false"><span
+                                                                class="semi-button-content"><span role="img"
+                                                                    aria-label="github_logo"
+                                                                    class="semi-icon semi-icon-large semi-icon-github_logo"><svg
+                                                                        viewBox="0 0 24 24" fill="none"
+                                                                        xmlns="http://www.w3.org/2000/svg" width="1em"
+                                                                        height="1em" focusable="false"
+                                                                        aria-hidden="true">
+                                                                        <path
+                                                                            d="M12.01 1a11 11 0 0 0-3.48 21.45c.55.11.75-.23.75-.52l-.02-2.05c-3.06.66-3.7-1.3-3.7-1.3-.5-1.28-1.22-1.61-1.22-1.61-1-.68.07-.68.07-.68 1.11.08 1.7 1.13 1.7 1.13.98 1.68 2.56 1.2 3.2.92.1-.72.39-1.2.7-1.48-2.45-.26-5.02-1.2-5.02-5.43 0-1.2.44-2.2 1.13-2.96-.1-.27-.49-1.4.11-2.91 0 0 .93-.3 3.03 1.13a10.66 10.66 0 0 1 5.5 0c2.1-1.42 3.03-1.13 3.03-1.13.6 1.51.22 2.64.1 2.91a4.21 4.21 0 0 1 1.14 2.96c0 4.23-2.57 5.16-5.03 5.43.4.35.74 1 .74 2.04l-.01 3.03c0 .29.2.63.74.52A11 11 0 0 0 12.01 1Z"
+                                                                            fill="currentColor"></path>
+                                                                        <path
+                                                                            d="M5.17 16.8c-.01.06-.1.08-.18.04-.07-.04-.13-.1-.09-.16.02-.06.11-.08.18-.04.08.04.11.11.1.16Zm.44.5c-.05.05-.16.01-.22-.06-.07-.07-.09-.18-.03-.24.05-.05.14-.01.22.06.07.1.09.2.03.24Zm.44.63c-.07.06-.18 0-.24-.09-.07-.09-.07-.22 0-.25.08-.06.18 0 .24.09.07.09.07.2 0 .25Zm.6.62c-.05.08-.18.06-.3-.03-.08-.1-.12-.22-.05-.28.06-.07.19-.05.3.04.09.07.1.2.05.27Zm.82.35c-.02.1-.14.13-.27.1-.13-.04-.2-.15-.18-.23.01-.09.14-.12.27-.09.13.04.2.13.18.22Zm.9.07c0 .1-.12.17-.24.17-.13 0-.24-.08-.24-.17 0-.09.11-.16.24-.16.12 0 .23.07.23.16Zm.83-.14c.02.09-.07.18-.2.2-.13.02-.23-.04-.25-.13-.02-.1.07-.18.2-.2.13-.02.23.04.25.13Z"
+                                                                            fill="currentColor"></path>
+                                                                    </svg></span><span class="semi-button-content-right"
+                                                                    x-semi-prop="children"><span class="ml-3">使用 GitHub
+                                                                        继续</span></span></span></button><button
+                                                            class="semi-button semi-button-tertiary semi-button-size-large semi-button-outline w-full h-12 flex items-center justify-center !rounded-full border border-gray-200 hover:bg-gray-50 transition-colors semi-button-with-icon"
+                                                            type="button" aria-disabled="false"><span
+                                                                class="semi-button-content"><span role="img"
+                                                                    class="semi-icon semi-icon-default"><svg
+                                                                        class="icon" viewBox="0 0 16 16" version="1.1"
+                                                                        xmlns="http://www.w3.org/2000/svg" width="1em"
+                                                                        height="1em"
+                                                                        style="color: rgb(233, 84, 32); width: 20px; height: 20px;">
+                                                                        <g id="linuxdo_icon" data-name="linuxdo_icon">
+                                                                            <path
+                                                                                d="m7.44,0s.09,0,.13,0c.09,0,.19,0,.28,0,.14,0,.29,0,.43,0,.09,0,.18,0,.27,0q.12,0,.25,0t.26.08c.15.03.29.06.44.08,1.97.38,3.78,1.47,4.95,3.11.04.06.09.12.13.18.67.96,1.15,2.11,1.3,3.28q0,.19.09.26c0,.15,0,.29,0,.44,0,.04,0,.09,0,.13,0,.09,0,.19,0,.28,0,.14,0,.29,0,.43,0,.09,0,.18,0,.27,0,.08,0,.17,0,.25q0,.19-.08.26c-.03.15-.06.29-.08.44-.38,1.97-1.47,3.78-3.11,4.95-.06.04-.12.09-.18.13-.96.67-2.11,1.15-3.28,1.3q-.19,0-.26.09c-.15,0-.29,0-.44,0-.04,0-.09,0-.13,0-.09,0-.19,0-.28,0-.14,0-.29,0-.43,0-.09,0-.18,0-.27,0-.08,0-.17,0-.25,0q-.19,0-.26-.08c-.15-.03-.29-.06-.44-.08-1.97-.38-3.78-1.47-4.95-3.11q-.07-.09-.13-.18c-.67-.96-1.15-2.11-1.3-3.28q0-.19-.09-.26c0-.15,0-.29,0-.44,0-.04,0-.09,0-.13,0-.09,0-.19,0-.28,0-.14,0-.29,0-.43,0-.09,0-.18,0-.27,0-.08,0-.17,0-.25q0-.19.08-.26c.03-.15.06-.29.08-.44.38-1.97,1.47-3.78,3.11-4.95.06-.04.12-.09.18-.13C4.42.73,5.57.26,6.74.1,7,.07,7.15,0,7.44,0Z"
+                                                                                fill="#EFEFEF"></path>
+                                                                            <path
+                                                                                d="m1.27,11.33h13.45c-.94,1.89-2.51,3.21-4.51,3.88-1.99.59-3.96.37-5.8-.57-1.25-.7-2.67-1.9-3.14-3.3Z"
+                                                                                fill="#FEB005"></path>
+                                                                            <path
+                                                                                d="m12.54,1.99c.87.7,1.82,1.59,2.18,2.68H1.27c.87-1.74,2.33-3.13,4.2-3.78,2.44-.79,5-.47,7.07,1.1Z"
+                                                                                fill="#1D1D1F"></path>
+                                                                        </g>
+                                                                    </svg></span><span class="semi-button-content-right"
+                                                                    x-semi-prop="children"><span class="ml-3">使用 LinuxDO
+                                                                        继续</span></span></span></button>
+                                                        <div class="semi-divider semi-divider-horizontal semi-divider-with-text semi-divider-with-text-center"
+                                                            style="margin-top: 12px; margin-bottom: 12px;"><span
+                                                                class="semi-divider_inner-text"
+                                                                x-semi-prop="children">或</span></div><button
+                                                            class="semi-button semi-button-primary semi-button-size-large w-full h-12 flex items-center justify-center bg-black text-white !rounded-full hover:bg-gray-800 transition-colors semi-button-with-icon"
+                                                            type="button" aria-disabled="false"><span
+                                                                class="semi-button-content"><span role="img"
+                                                                    aria-label="mail"
+                                                                    class="semi-icon semi-icon-large semi-icon-mail"><svg
+                                                                        viewBox="0 0 24 24" fill="none"
+                                                                        xmlns="http://www.w3.org/2000/svg" width="1em"
+                                                                        height="1em" focusable="false"
+                                                                        aria-hidden="true">
+                                                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                                                            d="M4 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H4Zm8 8L3.5 7h17L12 12Z"
+                                                                            fill="currentColor"></path>
+                                                                    </svg></span><span class="semi-button-content-right"
+                                                                    x-semi-prop="children"><span class="ml-3">使用 邮箱或用户名
+                                                                        登录</span></span></span></button>
+                                                    </div>
+                                                    <div class="mt-6 text-center text-sm"><span
+                                                            class="semi-typography semi-typography-primary semi-typography-normal">没有账户？
+                                                            <a class="text-blue-600 hover:text-blue-800 font-medium"
+                                                                href="/register">注册</a></span></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                </section>
+            </section>
+            <div class="Toastify"></div>
+        </section>
+    </div>
+
+
+    <div class="semi-toast-wrapper" id="toast-wrapper-177345154199" style="z-index: 1010;">
+        <div class="semi-toast-innerWrapper"></div>
+    </div>
+    <div class="semi-portal" style="z-index: 1000;">
+        <div class="">
+            <div class="semi-modal-mask"></div>
+            <div role="none" class="semi-modal-wrap">
+                <div class="semi-modal semi-modal-large" id="dialog-0">
+                    <div role="dialog" aria-modal="true" aria-labelledby="semi-modal-title"
+                        aria-describedby="semi-modal-body" class="semi-modal-content  undefined">
+                        <div class="semi-modal-header">
+                            <h5 class="semi-typography semi-modal-title semi-typography-primary semi-typography-normal semi-typography-h5"
+                                id="semi-modal-title" x-semi-prop="title">系统公告</h5><button aria-label="close"
+                                class="semi-button semi-button-tertiary semi-button-size-small semi-button-borderless semi-modal-close semi-button-with-icon semi-button-with-icon-only"
+                                type="button" aria-disabled="false"><span class="semi-button-content"><span role="img"
+                                        aria-label="close" class="semi-icon semi-icon-default semi-icon-close"
+                                        x-semi-prop="closeIcon"><svg viewBox="0 0 24 24" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            focusable="false" aria-hidden="true">
+                                            <path
+                                                d="M17.66 19.78a1.5 1.5 0 0 0 2.12-2.12L14.12 12l5.66-5.66a1.5 1.5 0 0 0-2.12-2.12L12 9.88 6.34 4.22a1.5 1.5 0 1 0-2.12 2.12L9.88 12l-5.66 5.66a1.5 1.5 0 0 0 2.12 2.12L12 14.12l5.66 5.66Z"
+                                                fill="currentColor"></path>
+                                        </svg></span></span></button>
+                        </div>
+                        <div class="semi-modal-body" id="semi-modal-body" x-semi-prop="children">
+                            <div class="max-h-[60vh] overflow-y-auto pr-2"
+                                style="scrollbar-width: thin; scrollbar-color: var(--semi-color-tertiary) transparent;">
+                                <br>
+                                <center style="font-size: 3em"><b>🚀快速开始</b></center>
+                                <br><br>
+
+                                <center style="font-size: 1.5em"><b>点击右上角 系统公告🔔 可再次查看 ｜ 完整内容可参考<a
+                                            href="https://docs.anyrouter.top" style="color: blue;"
+                                            target="_blank">使用文档</a></b></center>
+
+                                <p><br><br>
+                                    <span style="font-size: 1.5em">❗️提示</span>
+                                    <br><br>
+                                </p>
+                                <p>[2026/03/06] 最新版本的 claude code 对 Tool Search 功能做了限制，要求 API 地址为 api.anthropic.com
+                                    才能使用。该功能可以减少上下文中工具定义占用的长度，尤其是对于使用较多 mcp 的用户可以提升模型的表现。npm 版本可以通过修改代码替换其中的域名解决，bun
+                                    版本无法替换，建议使用 npm 版本。Linux/macOS 用户可以使用以下 Bash 脚本解决该问题（每次升级需要重新执行），如果使用其他中转域名例如
+                                    a-ocnfniawgw.cn-shanghai.fcapp.run，请将脚本中的 anyrouter.top 替换为你的使用的域名，或设置环境变量
+                                    API_HOST（无需 https:// 前缀，如果配置了端口号需要写端口号）。</p>
+                                <pre>#!/usr/bin/env bash
+set -euo pipefail
+
+host="${API_HOST:-anyrouter.top}"
+
+claude_cli="$(command -v claude || true)"
+
+if [[ -z "$claude_cli" ]]; then
+  echo "Error: claude command not found in PATH" &gt;&amp;2
+  exit 1
+fi
+
+pnpm_path="$(
+  grep "node_modules/@anthropic-ai/claude-code/cli.js" "$claude_cli" \
+    | tail -n 1 \
+    | tr ' ' '\n' \
+    | grep basedir || true
+)"
+
+if [[ -n "$pnpm_path" ]]; then
+  claude_cli="$(eval echo "$pnpm_path")"
+fi
+
+pnpm_path="$(realpath "$pnpm_path" 2&gt;/dev/null || true)"
+
+case "$(uname -s)" in
+  Darwin)
+    sed -i '' "s/\"api.anthropic.com\"/\"$host\"/g" "$claude_cli"
+    ;;
+  Linux)
+    sed -i "s/\"api.anthropic.com\"/\"$host\"/g" "$claude_cli"
+    ;;
+  *)
+    echo "错误：不支持的操作系统" &gt;&amp;2
+    ;;
+esac
+</pre>
+
+                                <p><br><br></p>
+                                <p>[2026/02/11] claude-opus-4-5-20251101 模型即将在 2 月 13 日下线，建议所有用户切换到 claude-opus-4-6 模型。
+                                </p>
+                                <p><br><br></p>
+                                <p>[2026/02/09] openclaw 免配置使用活动将持续到春节前，国内用户建议使用 <a
+                                        href="https://a-ocnfniawgw.cn-shanghai.fcapp.run">https://a-ocnfniawgw.cn-shanghai.fcapp.run</a>
+                                    作为 baseUrl。</p>
+                                <p><br><br></p>
+                                <p>[2026/02/06] openclaw 3天免费活动：短期内openclaw 产生的流量全部免费。阅读或发送 <a
+                                        href="https://anyrouter.top/openclaw" style="color: blue;" target="_blank">
+                                        https://anyrouter.top/openclaw</a> 给 openclaw 自动配置。</p>
+                                <p><br><br></p>
+                                <p>[2026/02/05] 本站现已支持 Claude Opus 4.5 在 openclaw 中使用，请在初始化之后编辑
+                                    <code>~/.openclaw/openclaw.json</code> 并修改以下两个字段</p>
+                                <pre>{
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "anyrouter": {
+        "baseUrl": "https://anyrouter.top",
+        "apiKey": "your-api-key",
+        "api": "anthropic-messages",
+        "models": [
+          {
+            "id": "claude-opus-4-6",
+            "name": "Claude Opus 4.6",
+            "reasoning": true,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "anyrouter/claude-opus-4-6"
+      }
+    }
+  }
+}
+</pre>
+                                <p>其中 baseUrl 可以设置为任意一个镜像地址，将 your-api-key 替换为你的 API 令牌即可</p>
+                                <p><br><br>
+                                    [2025/09/30] Claude Sonnet 4.5 模型现已发布，使用 npm i -g @anthropic-ai/claude-code 更新最新版本
+                                    Claude Code 并使用 /model 选择 sonnet 4.5 体验最新模型
+                                    <br><br>
+                                    [2025/07/27] 本站目前试验性开放邮箱登录，为防止滥用，当前仅允许 *.edu.cn
+                                    后缀邮箱注册，发送邮件可能有一定的延迟，也可能被识别为垃圾邮件，请注意检查
+                                    <br><br>
+                                    [2025/07/16] 由于持续遭受攻击，本站停止服务一天，请关注后续通知。另外本站从未官方或授权其他人建立群聊、发布教程等，除官网所示备用 API
+                                    域名外也没有建立其他 AnyRouter 或近似名称的镜像站，请注意避免受到欺骗
+                                    <br><br>
+                                    [2025/07/15] 此前的封禁中有一条错误的规则导致很多用户正常通过 GitHub
+                                    登录会遭遇封禁，现在已经找到了问题并进行了修复，烦请各位用户通过自助解封功能恢复账号，造成不便敬请谅解
+                                    <br><br>
+                                    [2025/07/15] 根据启发式规则封禁了部分用户。后续将提供自助解除封禁的功能，目前管理员无法对所有此类邮件进行回复，请耐心等待
+                                    <br><br>
+                                    [2025/07/15] 本站日前遭遇了大量攻击和滥用。为保障服务质量，本站暂时停止来自 Github 账号的新用户注册；来自 Linux Do
+                                    账号的注册以及所有已注册用户的登录均不受影响。
+                                </p>
+                                <p><br><br>
+                                    <span style="font-size: 1.5em"> 1️⃣ 安装 Node.js（已安装可跳过）</span>
+                                    <br><br>
+                                    确保 Node.js 版本 ≥ 18.0
+                                </p>
+                                <pre><code class="language-bash"># Ubuntu / Debian 用户
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo bash -
+sudo apt-get install -y nodejs
+node --version
+
+# macOS 用户
+sudo xcode-select --install
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+brew install node
+node --version
+</code></pre>
+                                <p><br><br>
+                                    <span style="font-size: 1.5em">2️⃣ 安装 Claude Code</span>
+                                    <br><br>
+                                </p>
+                                <pre><code class="language-bash">npm install -g @anthropic-ai/claude-code
+claude --version
+</code></pre>
+                                <p><br><br>
+                                    <span style="font-size: 1.5em">3️⃣ 开始使用</span>
+                                    <br><br>
+                                </p>
+                                <ul>
+                                    <li><strong>获取 Auth Token：</strong> <code>ANTHROPIC_AUTH_TOKEN</code> ：注册后在
+                                        <code>API令牌</code> 页面点击 <code>添加令牌</code> 获得（以 <code>sk-</code> 开头）<ul>
+                                            <li>名称随意，额度建议设为无限额度，其他保持默认设置即可</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <br>
+
+                                <ul>
+                                    <li><strong>API地址：</strong>
+                                        <code>ANTHROPIC_BASE_URL</code>：<code>https://anyrouter.top</code> 是本站的 API
+                                        服务地址，<strong>与主站地址相同</strong></li>
+                                </ul>
+                                <br>
+                                在您的项目目录下运行：
+                                <br>
+
+                                <pre><code class="language-bash">cd your-project-folder
+export ANTHROPIC_AUTH_TOKEN=sk-... 
+export ANTHROPIC_BASE_URL=https://anyrouter.top
+claude
+</code></pre>
+                                <br>
+                                运行后
+
+                                <ul>
+                                    <li>选择你喜欢的主题 + Enter</li>
+                                    <li>确认安全须知 + Enter</li>
+                                    <li>使用默认 Terminal 配置 + Enter</li>
+                                    <li>信任工作目录 + Enter</li>
+                                </ul>
+                                <br>
+                                开始在终端里和你的 AI 编程搭档一起写代码吧！🚀
+
+                                <p><br><br></p>
+                                <p><span style="font-size: 1.5em">4️⃣ 配置环境变量（推荐）</span>
+                                    <br><br>
+                                    为避免每次重复输入，可将环境变量写入 bash_profile 和 bashrc：
+                                    <br>
+                                </p>
+                                <pre><code class="language-bash">echo -e '\n export ANTHROPIC_AUTH_TOKEN=sk-...' &gt;&gt; ~/.bash_profile
+echo -e '\n export ANTHROPIC_BASE_URL=https://anyrouter.top' &gt;&gt; ~/.bash_profile
+echo -e '\n export ANTHROPIC_AUTH_TOKEN=sk-...' &gt;&gt; ~/.bashrc
+echo -e '\n export ANTHROPIC_BASE_URL=https://anyrouter.top' &gt;&gt; ~/.bashrc
+echo -e '\n export ANTHROPIC_AUTH_TOKEN=sk-...' &gt;&gt; ~/.zshrc
+echo -e '\n export ANTHROPIC_BASE_URL=https://anyrouter.top' &gt;&gt; ~/.zshrc
+</code></pre>
+                                <br>
+                                重启终端后，直接使用：
+                                <br>
+
+                                <pre><code class="language-bash">cd your-project-folder
+claude
+</code></pre>
+                                <br>
+                                即可使用 Claude Code
+
+                                <p><br><br></p>
+                                <p><span style="font-size: 1.5em"> 💡 OpenAI Codex 使用方式 </span>
+                                    <br><br>
+                                    <span style="font-size: 1.5em"> 1️⃣ 安装 Node.js</span>
+                                    <br><br>
+                                    与 Claude Code 步骤 1️⃣ 相同
+                                    <br><br>
+                                    <span style="font-size: 1.5em"> 2️⃣ 安装 codex </span>
+                                    <br><br>
+                                </p>
+                                <pre><code class="language-bash">npm i -g @openai/codex
+codex --version
+</code></pre>
+                                <p><br><br>
+                                    <span style="font-size: 1.5em"> 3️⃣ 开始使用 </span>
+                                    <br><br>
+                                </p>
+                                <ul>
+                                    <li><strong>获取 Auth Token：</strong> 注册后在 <code>API令牌</code> 页面点击 <code>添加令牌</code>
+                                        获得（以 <code>sk-</code> 开头）<ul>
+                                            <li>名称随意，额度建议设为无限额度，其他保持默认设置即可
+                                                <br><br>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>创建 <code>~/.codex/config.toml</code> 文件，并添加如下配置：</li>
+                                </ul>
+                                <pre><code class="language-toml">model = "gpt-5-codex"
+model_provider = "anyrouter"
+preferred_auth_method = "apikey"
+
+
+[model_providers.anyrouter]
+name = "Any Router"
+base_url = "https://anyrouter.top/v1"
+wire_api = "responses"
+</code></pre>
+                                <ul>
+                                    <li>创建 <code>~/.codex/auth.json</code> 文件，并添加如下配置：</li>
+                                </ul>
+                                <pre><code class="language-json">{
+  "OPENAI_API_KEY":"这里换成你申请的 KEY"
+}
+</code></pre>
+                                <p><br><br>
+                                    ⚠️ 上述配置文件的路径 <code>~/.codex</code> 也可以用 <code>CODEX_HOME</code> 环境变量指定
+                                    <br><br>
+                                    在您的项目目录下运行：
+                                    <br>
+                                </p>
+                                <pre><code class="language-bash">cd your-project-folder
+codex
+</code></pre>
+                                <p><br><br></p>
+                                <p><span style="font-size: 1.5em"> ❓FAQ </span>
+                                    <br><br>
+                                </p>
+                                <ul>
+                                    <li>本站直接接入官方 Claude Code 转发，无法转发非 Claude Code 的 API 流量
+                                        <br><br>
+                                    </li>
+                                    <li>如遇 API 报错，可能是转发代理不稳定导致，可以考虑退出 Claude Code 重试几次
+                                        <br><br>
+                                    </li>
+                                    <li>如果网页遇到登录错误可以尝试清除本站的 Cookie，重新登录
+                                        <br><br>
+                                    </li>
+                                    <li><code>Invalid API Key  · Please run /login</code> 怎么解决？这表明 Claude Code 没有检测到
+                                        <code>ANTHROPIC_AUTH_TOKEN</code> 和 <code>ANTHROPIC_BASE_URL</code>
+                                        环境变量，检查环境变量是否配好。
+                                        <br><br>
+                                    </li>
+                                    <li>显示 <code>offline</code> 是什么原因？Claude Code 会通过检查是否能连接到 Google 来对网络进行判断。显示
+                                        <code>offline</code> 并不影响正常使用 Claude Code，只是表明 Claude Code 未能连接 Google。
+                                        <br><br>
+                                    </li>
+                                    <li>为什么浏览网页的 Fetch 会失败？这是因为 Claude Code 在访问网页前会调用 Claude
+                                        的服务来判断网页是否可以访问。需要保持国际互联网连接并进行全局代理，才可以访问 Claude 判断网页是否可以访问的服务。
+                                        <br><br>
+                                    </li>
+                                    <li>为什么请求总是显示 fetch failed？可能是因为所在地区的网络环境导致的，可以尝试使用代理工具或者使用备用 API 端点
+                                        <code>ANTHROPIC_BASE_URL=https://pmpjfbhq.cn-nb1.rainapp.top</code></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="semi-modal-footer" x-semi-prop="footer">
+                            <div class="flex justify-end"><button
+                                    class="semi-button semi-button-secondary semi-button-light !rounded-full"
+                                    type="button" aria-disabled="false"><span class="semi-button-content"
+                                        x-semi-prop="children">今日关闭</span></button><button
+                                    class="semi-button semi-button-primary semi-button-light !rounded-full"
+                                    type="button" aria-disabled="false"><span class="semi-button-content"
+                                        x-semi-prop="children">关闭公告</span></button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
